@@ -1,0 +1,22 @@
+Step,Issue found,Rows affected,Action taken
+Text,Extra spaces before/after text,363,Trimmed whitespace
+Text,"Placeholder values (N/A, blank, Not available)",20,Converted to proper missing values
+Consistency,Inconsistent spelling/case in Region,409,"Standardized to North, South, East, West"
+Consistency,Inconsistent spelling/case in Category,360,"Standardized to Electronics, Furniture, Stationery, Accessories"
+Consistency,Inconsistent spelling/case in Payment_Status,287,"Standardized to Paid, Pending, Refunded"
+Consistency,Customer names in mixed case,252,Converted to Title Case
+Consistency,Emails in capital letters,100,Converted to lowercase
+Validation,Invalid email addresses,26,Set to missing
+Format,Dates in different formats,251,Converted to one format (YYYY-MM-DD)
+Format,"Prices with symbols (₹, Rs.) or commas",309,Converted to plain numbers
+Validation,Negative or zero quantities,12,Treated as invalid and set to missing
+Duplicates,Exact duplicate rows,33,Removed
+Duplicates,Same Order_ID repeated,0,"Kept the first, removed the rest"
+Missing,Orders with no usable date,3,Removed (cannot be reported on)
+Missing,Missing Unit_Price,16,Filled with median price of the same product
+Missing,Missing Quantity,25,Filled with median quantity of the same product
+Missing,Missing Customer_Name,9,Filled with 'Unknown'
+Missing,Missing Email,47,Filled with 'Unknown'
+Missing,Missing Region,0,Filled with 'Unknown'
+Missing,Missing Payment_Status,16,Filled with 'Unknown'
+Result,Rows before: 533,0,Rows after cleaning: 497 (removed 36)

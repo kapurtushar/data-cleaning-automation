@@ -1,0 +1,498 @@
+Order_ID,Order_Date,Customer_Name,Email,Region,Category,Product,Quantity,Unit_Price,Payment_Status,Revenue,Net_Revenue
+ORD-1054,2025-01-01,Karan Iyer,karan.iyer@mail.com,North,Furniture,Bookshelf,2,5047.65,Paid,10095.3,10095.3
+ORD-1258,2025-01-01,Ananya Reddy,ananya.reddy@mail.com,North,Furniture,Bookshelf,5,5190.219999999999,Paid,25951.1,25951.1
+ORD-1411,2025-01-03,Rohan Gupta,rohan.gupta@mail.com,West,Accessories,Water Bottle,12,675.12,Paid,8101.44,8101.44
+ORD-1253,2025-01-05,Karan Gupta,karan.gupta@mail.com,East,Furniture,Bookshelf,2,5088.69,Paid,10177.38,10177.38
+ORD-1135,2025-01-06,Aarav Sharma,aarav.sharma@mail.com,North,Electronics,Headphones,4,3648.32,Paid,14593.28,14593.28
+ORD-1182,2025-01-07,Pooja Sharma,pooja.sharma@mail.com,South,Electronics,Laptop,4,50833.23,Paid,203332.92,203332.92
+ORD-1306,2025-01-07,Rohan Nair,rohan.nair@mail.com,South,Furniture,Bookshelf,5,5194.91,Paid,25974.55,25974.55
+ORD-1318,2025-01-07,Meera Mehta,meera.mehta@mail.com,East,Furniture,Office Chair,2,7843.06,Pending,15686.12,15686.12
+ORD-1191,2025-01-09,Vikram Reddy,vikram.reddy@mail.com,East,Electronics,Smartphone,4,23938.77,Paid,95755.08,95755.08
+ORD-1308,2025-01-11,Aarav Reddy,aarav.reddy@mail.com,West,Stationery,Notebook Pack,9,472.36,Refunded,4251.24,0.0
+ORD-1435,2025-01-13,Rohan Nair,rohan.nair@mail.com,North,Furniture,Bookshelf,2,5439.92,Paid,10879.84,10879.84
+ORD-1346,2025-01-14,Ananya Joshi,ananya.joshi@mail.com,West,Stationery,Pen Set,3,327.4,Paid,982.2,982.2
+ORD-1334,2025-01-14,Karan Sharma,karan.sharma@mail.com,East,Furniture,Bookshelf,2,5382.69,Paid,10765.38,10765.38
+ORD-1336,2025-01-15,Rohan Verma,rohan.verma@mail.com,South,Stationery,Pen Set,15,334.85,Paid,5022.75,5022.75
+ORD-1238,2025-01-15,Karan Reddy,karan.reddy@mail.com,East,Accessories,Backpack,3,1766.0,Paid,5298.0,5298.0
+ORD-1103,2025-01-16,Unknown,meera.iyer@mail.com,East,Stationery,Pen Set,6,305.2,Paid,1831.2,1831.2
+ORD-1051,2025-01-16,Neha Gupta,neha.gupta@mail.com,North,Furniture,Standing Desk,4,16409.09,Paid,65636.36,65636.36
+ORD-1377,2025-01-17,Sneha Nair,sneha.nair@mail.com,North,Furniture,Office Chair,4,8032.0,Paid,32128.0,32128.0
+ORD-1130,2025-01-18,Rahul Mehta,rahul.mehta@mail.com,East,Furniture,Standing Desk,2,17009.73,Paid,34019.46,34019.46
+ORD-1232,2025-01-18,Pooja Nair,pooja.nair@mail.com,North,Furniture,Office Chair,3,7830.0,Unknown,23490.0,23490.0
+ORD-1268,2025-01-20,Vikram Mehta,Unknown,West,Accessories,Backpack,3,1860.79,Paid,5582.37,5582.37
+ORD-1404,2025-01-20,Aarav Gupta,Unknown,North,Electronics,Laptop,4,53942.69,Paid,215770.76,215770.76
+ORD-1487,2025-01-23,Pooja Iyer,pooja.iyer@mail.com,West,Accessories,Water Bottle,6,647.62,Pending,3885.72,3885.72
+ORD-1285,2025-01-24,Priya Gupta,priya.gupta@mail.com,South,Furniture,Standing Desk,4,15960.63,Paid,63842.52,63842.52
+ORD-1255,2025-01-24,Rahul Nair,rahul.nair@mail.com,West,Furniture,Bookshelf,4,5032.0,Paid,20128.0,20128.0
+ORD-1148,2025-01-25,Ananya Mehta,ananya.mehta@mail.com,North,Stationery,Notebook Pack,3,448.97,Paid,1346.91,1346.91
+ORD-1171,2025-01-26,Rohan Joshi,rohan.joshi@mail.com,West,Electronics,Laptop,4,52837.73,Paid,211350.92,211350.92
+ORD-1355,2025-01-26,Arjun Kapoor,arjun.kapoor@mail.com,South,Furniture,Standing Desk,3,16157.77,Pending,48473.31,48473.31
+ORD-1144,2025-01-27,Ananya Mehta,Unknown,West,Stationery,Pen Set,12,310.28,Paid,3723.36,3723.36
+ORD-1203,2025-01-27,Arjun Kapoor,arjun.kapoor@mail.com,South,Accessories,Water Bottle,9,625.31,Paid,5627.79,5627.79
+ORD-1378,2025-02-01,Ananya Gupta,ananya.gupta@mail.com,East,Stationery,Notebook Pack,9,450.48,Refunded,4054.32,0.0
+ORD-1415,2025-02-02,Meera Singh,meera.singh@mail.com,West,Electronics,Smartphone,1,24485.69,Paid,24485.69,24485.69
+ORD-1288,2025-02-04,Karan Singh,karan.singh@mail.com,South,Furniture,Standing Desk,5,16734.0,Paid,83670.0,83670.0
+ORD-1129,2025-02-05,Ananya Verma,ananya.verma@mail.com,South,Electronics,Headphones,1,3534.9,Paid,3534.9,3534.9
+ORD-1022,2025-02-06,Arjun Singh,arjun.singh@mail.com,West,Stationery,Pen Set,6,326.0,Paid,1956.0,1956.0
+ORD-1206,2025-02-07,Arjun Joshi,arjun.joshi@mail.com,South,Stationery,Pen Set,12,325.52,Paid,3906.24,3906.24
+ORD-1431,2025-02-12,Priya Iyer,priya.iyer@mail.com,North,Stationery,Pen Set,9,313.71,Paid,2823.39,2823.39
+ORD-1335,2025-02-13,Rahul Mehta,rahul.mehta@mail.com,South,Furniture,Office Chair,3,7963.96,Paid,23891.88,23891.88
+ORD-1075,2025-02-13,Rahul Gupta,rahul.gupta@mail.com,East,Accessories,Water Bottle,3,671.6,Paid,2014.8,2014.8
+ORD-1117,2025-02-13,Arjun Mehta,arjun.mehta@mail.com,East,Stationery,Pen Set,9,325.78,Paid,2932.02,2932.02
+ORD-1303,2025-02-13,Aarav Sharma,aarav.sharma@mail.com,South,Stationery,Notebook Pack,12,452.95,Paid,5435.4,5435.4
+ORD-1136,2025-02-14,Meera Kapoor,meera.kapoor@mail.com,North,Stationery,Pen Set,3,304.75,Paid,914.25,914.25
+ORD-1484,2025-02-16,Priya Mehta,priya.mehta@mail.com,North,Stationery,Pen Set,9,309.0,Refunded,2781.0,0.0
+ORD-1430,2025-02-16,Vikram Verma,vikram.verma@mail.com,East,Furniture,Bookshelf,1,5031.03,Pending,5031.03,5031.03
+ORD-1450,2025-02-16,Karan Nair,karan.nair@mail.com,South,Accessories,Backpack,5,1759.26,Pending,8796.3,8796.3
+ORD-1004,2025-02-19,Rohan Reddy,rohan.reddy@mail.com,North,Accessories,Backpack,3,1767.13,Paid,5301.39,5301.39
+ORD-1102,2025-02-20,Rahul Joshi,rahul.joshi@mail.com,North,Electronics,Headphones,1,3382.96,Paid,3382.96,3382.96
+ORD-1341,2025-02-20,Aarav Sharma,aarav.sharma@mail.com,West,Stationery,Notebook Pack,6,464.27,Paid,2785.62,2785.62
+ORD-1384,2025-02-21,Rahul Gupta,rahul.gupta@mail.com,East,Furniture,Standing Desk,2,16405.62,Paid,32811.24,32811.24
+ORD-1297,2025-02-21,Vikram Verma,vikram.verma@mail.com,North,Furniture,Standing Desk,5,16619.0,Paid,83095.0,83095.0
+ORD-1321,2025-02-23,Aarav Kapoor,aarav.kapoor@mail.com,East,Furniture,Bookshelf,3,5408.15,Paid,16224.45,16224.45
+ORD-1245,2025-02-27,Vikram Gupta,vikram.gupta@mail.com,West,Accessories,Water Bottle,15,638.76,Unknown,9581.4,9581.4
+ORD-1039,2025-03-01,Aarav Joshi,aarav.joshi@mail.com,West,Furniture,Office Chair,2,7635.0,Paid,15270.0,15270.0
+ORD-1079,2025-03-02,Ananya Nair,ananya.nair@mail.com,East,Furniture,Bookshelf,4,5064.61,Paid,20258.44,20258.44
+ORD-1081,2025-03-03,Arjun Gupta,arjun.gupta@mail.com,East,Furniture,Standing Desk,3,17220.0,Pending,51660.0,51660.0
+ORD-1399,2025-03-03,Rohan Joshi,Unknown,South,Accessories,Backpack,4,1774.09,Paid,7096.36,7096.36
+ORD-1189,2025-03-06,Meera Sharma,meera.sharma@mail.com,North,Furniture,Office Chair,3,7738.87,Paid,23216.61,23216.61
+ORD-1185,2025-03-07,Vikram Verma,Unknown,North,Accessories,Water Bottle,6,676.4,Paid,4058.4,4058.4
+ORD-1360,2025-03-07,Sneha Nair,sneha.nair@mail.com,South,Stationery,Notebook Pack,6,427.97,Paid,2567.82,2567.82
+ORD-1126,2025-03-08,Meera Iyer,meera.iyer@mail.com,West,Furniture,Standing Desk,4,16538.55,Paid,66154.2,66154.2
+ORD-1500,2025-03-09,Rahul Singh,rahul.singh@mail.com,North,Electronics,Smartphone,1,23961.0,Pending,23961.0,23961.0
+ORD-1329,2025-03-09,Neha Gupta,neha.gupta@mail.com,South,Stationery,Notebook Pack,3,437.39,Paid,1312.17,1312.17
+ORD-1220,2025-03-10,Priya Verma,priya.verma@mail.com,East,Electronics,Smartphone,2,23961.0,Paid,47922.0,47922.0
+ORD-1020,2025-03-10,Vikram Joshi,vikram.joshi@mail.com,West,Electronics,Laptop,4,51301.52,Paid,205206.08,205206.08
+ORD-1451,2025-03-10,Vikram Kapoor,vikram.kapoor@mail.com,North,Accessories,Backpack,5,1849.39,Paid,9246.95,9246.95
+ORD-1127,2025-03-10,Rohan Joshi,rohan.joshi@mail.com,South,Furniture,Bookshelf,5,5238.08,Paid,26190.4,26190.4
+ORD-1485,2025-03-10,Priya Kapoor,priya.kapoor@mail.com,West,Accessories,Water Bottle,9,637.0,Refunded,5733.0,0.0
+ORD-1357,2025-03-12,Meera Sharma,meera.sharma@mail.com,East,Electronics,Smartphone,3,24224.52,Paid,72673.56,72673.56
+ORD-1003,2025-03-12,Aarav Gupta,aarav.gupta@mail.com,North,Furniture,Office Chair,5,7435.8,Paid,37179.0,37179.0
+ORD-1454,2025-03-13,Neha Mehta,Unknown,West,Furniture,Office Chair,2,7569.0,Pending,15138.0,15138.0
+ORD-1498,2025-03-15,Karan Nair,karan.nair@mail.com,East,Furniture,Office Chair,2,7900.39,Paid,15800.78,15800.78
+ORD-1462,2025-03-17,Sneha Nair,sneha.nair@mail.com,East,Stationery,Pen Set,6,319.03,Paid,1914.18,1914.18
+ORD-1452,2025-03-17,Ananya Gupta,ananya.gupta@mail.com,West,Stationery,Pen Set,15,329.93,Paid,4948.95,4948.95
+ORD-1439,2025-03-19,Ananya Nair,Unknown,West,Stationery,Pen Set,9,313.54,Paid,2821.86,2821.86
+ORD-1114,2025-03-19,Rahul Sharma,rahul.sharma@mail.com,West,Accessories,Backpack,1,1855.46,Pending,1855.46,1855.46
+ORD-1178,2025-03-20,Meera Iyer,meera.iyer@mail.com,North,Furniture,Bookshelf,5,5263.0,Unknown,26315.0,26315.0
+ORD-1125,2025-03-20,Rohan Sharma,rohan.sharma@mail.com,North,Furniture,Bookshelf,1,5013.01,Paid,5013.01,5013.01
+ORD-1388,2025-03-21,Priya Verma,priya.verma@mail.com,South,Stationery,Notebook Pack,6,449.19,Paid,2695.14,2695.14
+ORD-1289,2025-03-22,Sneha Reddy,sneha.reddy@mail.com,East,Furniture,Office Chair,4,7533.0,Paid,30132.0,30132.0
+ORD-1495,2025-03-23,Sneha Verma,sneha.verma@mail.com,East,Accessories,Water Bottle,15,650.9,Paid,9763.5,9763.5
+ORD-1100,2025-03-24,Sneha Sharma,sneha.sharma@mail.com,West,Accessories,Backpack,1,1768.0,Paid,1768.0,1768.0
+ORD-1490,2025-03-25,Aarav Joshi,Unknown,North,Furniture,Bookshelf,1,5056.69,Unknown,5056.69,5056.69
+ORD-1465,2025-03-27,Unknown,pooja.mehta@mail.com,West,Electronics,Laptop,1,49485.77,Paid,49485.77,49485.77
+ORD-1198,2025-04-01,Arjun Gupta,arjun.gupta@mail.com,East,Stationery,Notebook Pack,9,436.93,Refunded,3932.37,0.0
+ORD-1438,2025-04-02,Aarav Joshi,aarav.joshi@mail.com,West,Accessories,Water Bottle,6,640.29,Paid,3841.74,3841.74
+ORD-1034,2025-04-03,Unknown,arjun.reddy@mail.com,South,Electronics,Headphones,1,3645.0,Paid,3645.0,3645.0
+ORD-1272,2025-04-04,Aarav Gupta,aarav.gupta@mail.com,West,Furniture,Standing Desk,2,16146.06,Paid,32292.12,32292.12
+ORD-1078,2025-04-04,Sneha Verma,sneha.verma@mail.com,South,Furniture,Bookshelf,3,5005.23,Paid,15015.69,15015.69
+ORD-1397,2025-04-05,Aarav Singh,aarav.singh@mail.com,South,Electronics,Laptop,3,54162.19,Paid,162486.57,162486.57
+ORD-1395,2025-04-06,Meera Singh,meera.singh@mail.com,South,Accessories,Backpack,1,1794.2649999999999,Paid,1794.26,1794.26
+ORD-1186,2025-04-08,Rahul Sharma,rahul.sharma@mail.com,South,Electronics,Headphones,3,3425.34,Unknown,10276.02,10276.02
+ORD-1461,2025-04-08,Ananya Iyer,ananya.iyer@mail.com,North,Furniture,Office Chair,4,7835.145,Paid,31340.58,31340.58
+ORD-1063,2025-04-08,Karan Reddy,karan.reddy@mail.com,West,Electronics,Laptop,4,51214.41,Paid,204857.64,204857.64
+ORD-1152,2025-04-09,Karan Iyer,karan.iyer@mail.com,South,Furniture,Bookshelf,5,5204.04,Pending,26020.2,26020.2
+ORD-1362,2025-04-09,Ananya Singh,ananya.singh@mail.com,West,Stationery,Notebook Pack,9,443.59,Paid,3992.31,3992.31
+ORD-1076,2025-04-10,Priya Gupta,priya.gupta@mail.com,West,Electronics,Laptop,2,50712.0,Paid,101424.0,101424.0
+ORD-1446,2025-04-14,Arjun Gupta,arjun.gupta@mail.com,West,Furniture,Office Chair,1,7835.145,Paid,7835.14,7835.14
+ORD-1429,2025-04-15,Rahul Iyer,rahul.iyer@mail.com,North,Electronics,Laptop,4,49718.0,Refunded,198872.0,0.0
+ORD-1113,2025-04-16,Rahul Kapoor,Unknown,East,Electronics,Laptop,2,50515.59,Paid,101031.18,101031.18
+ORD-1276,2025-04-16,Unknown,ananya.gupta@mail.com,North,Accessories,Backpack,5,1756.52,Paid,8782.6,8782.6
+ORD-1286,2025-04-17,Ananya Kapoor,ananya.kapoor@mail.com,North,Stationery,Pen Set,12,322.01,Paid,3864.12,3864.12
+ORD-1188,2025-04-17,Sneha Singh,sneha.singh@mail.com,South,Furniture,Standing Desk,1,15859.63,Paid,15859.63,15859.63
+ORD-1315,2025-04-17,Aarav Kapoor,aarav.kapoor@mail.com,West,Accessories,Backpack,2,1723.06,Paid,3446.12,3446.12
+ORD-1343,2025-04-21,Priya Reddy,priya.reddy@mail.com,West,Furniture,Office Chair,2,7558.46,Paid,15116.92,15116.92
+ORD-1065,2025-05-01,Meera Joshi,meera.joshi@mail.com,West,Accessories,Water Bottle,12,657.44,Paid,7889.28,7889.28
+ORD-1042,2025-05-01,Priya Mehta,priya.mehta@mail.com,North,Electronics,Laptop,4,53828.0,Pending,215312.0,215312.0
+ORD-1369,2025-05-02,Neha Iyer,neha.iyer@mail.com,South,Electronics,Headphones,1,3349.27,Paid,3349.27,3349.27
+ORD-1281,2025-05-03,Karan Gupta,karan.gupta@mail.com,South,Electronics,Laptop,3,51506.0,Paid,154518.0,154518.0
+ORD-1274,2025-05-04,Aarav Singh,aarav.singh@mail.com,West,Stationery,Notebook Pack,9,439.28,Paid,3953.52,3953.52
+ORD-1124,2025-05-04,Vikram Reddy,vikram.reddy@mail.com,North,Stationery,Pen Set,15,305.36,Paid,4580.4,4580.4
+ORD-1473,2025-05-06,Arjun Kapoor,arjun.kapoor@mail.com,West,Furniture,Bookshelf,3,5021.0,Paid,15063.0,15063.0
+ORD-1121,2025-05-06,Arjun Verma,arjun.verma@mail.com,West,Stationery,Pen Set,9,326.78,Unknown,2941.02,2941.02
+ORD-1420,2025-05-06,Rahul Joshi,rahul.joshi@mail.com,South,Electronics,Headphones,1,3473.11,Paid,3473.11,3473.11
+ORD-1470,2025-05-06,Rahul Sharma,rahul.sharma@mail.com,South,Electronics,Laptop,1,53547.3,Paid,53547.3,53547.3
+ORD-1072,2025-05-07,Neha Iyer,neha.iyer@mail.com,East,Electronics,Smartphone,2,23544.75,Paid,47089.5,47089.5
+ORD-1239,2025-05-07,Pooja Mehta,pooja.mehta@mail.com,South,Furniture,Office Chair,3,7506.35,Refunded,22519.05,0.0
+ORD-1386,2025-05-08,Vikram Gupta,vikram.gupta@mail.com,West,Stationery,Pen Set,12,304.82,Pending,3657.84,3657.84
+ORD-1162,2025-05-09,Pooja Joshi,pooja.joshi@mail.com,North,Furniture,Office Chair,5,8138.35,Paid,40691.75,40691.75
+ORD-1120,2025-05-10,Meera Joshi,meera.joshi@mail.com,North,Electronics,Laptop,1,52661.0,Paid,52661.0,52661.0
+ORD-1455,2025-05-11,Vikram Joshi,vikram.joshi@mail.com,East,Electronics,Smartphone,2,25169.0,Paid,50338.0,50338.0
+ORD-1061,2025-05-11,Rohan Kapoor,rohan.kapoor@mail.com,West,Furniture,Office Chair,2,7906.08,Paid,15812.16,15812.16
+ORD-1140,2025-05-11,Aarav Sharma,aarav.sharma@mail.com,West,Electronics,Smartphone,1,23514.38,Paid,23514.38,23514.38
+ORD-1354,2025-05-12,Meera Nair,meera.nair@mail.com,North,Accessories,Backpack,5,1818.73,Pending,9093.65,9093.65
+ORD-1110,2025-05-12,Priya Verma,priya.verma@mail.com,East,Electronics,Smartphone,2,24691.0,Paid,49382.0,49382.0
+ORD-1184,2025-05-14,Ananya Singh,ananya.singh@mail.com,East,Accessories,Backpack,2,1818.42,Paid,3636.84,3636.84
+ORD-1361,2025-05-14,Sneha Kapoor,Unknown,East,Furniture,Office Chair,4,7768.0,Paid,31072.0,31072.0
+ORD-1010,2025-05-14,Arjun Joshi,arjun.joshi@mail.com,East,Electronics,Headphones,2,3450.04,Paid,6900.08,6900.08
+ORD-1442,2025-05-15,Aarav Verma,aarav.verma@mail.com,North,Electronics,Headphones,5,3359.11,Paid,16795.55,16795.55
+ORD-1492,2025-05-15,Neha Kapoor,neha.kapoor@mail.com,North,Electronics,Smartphone,4,24184.43,Refunded,96737.72,0.0
+ORD-1421,2025-05-16,Priya Singh,priya.singh@mail.com,North,Electronics,Headphones,2,3348.7,Paid,6697.4,6697.4
+ORD-1008,2025-05-17,Neha Verma,neha.verma@mail.com,North,Electronics,Headphones,3,3438.68,Pending,10316.04,10316.04
+ORD-1097,2025-05-17,Sneha Verma,sneha.verma@mail.com,South,Electronics,Laptop,1,50399.29,Paid,50399.29,50399.29
+ORD-1115,2025-05-18,Priya Kapoor,priya.kapoor@mail.com,West,Furniture,Bookshelf,2,5190.219999999999,Paid,10380.44,10380.44
+ORD-1181,2025-05-19,Vikram Iyer,vikram.iyer@mail.com,East,Electronics,Laptop,4,52198.0,Paid,208792.0,208792.0
+ORD-1049,2025-05-19,Sneha Nair,sneha.nair@mail.com,South,Electronics,Laptop,2,49911.0,Paid,99822.0,99822.0
+ORD-1240,2025-05-20,Pooja Nair,pooja.nair@mail.com,East,Accessories,Backpack,2,1841.78,Paid,3683.56,3683.56
+ORD-1048,2025-05-20,Ananya Iyer,ananya.iyer@mail.com,East,Electronics,Laptop,3,50596.18,Paid,151788.54,151788.54
+ORD-1459,2025-05-20,Rahul Reddy,rahul.reddy@mail.com,North,Electronics,Laptop,3,53927.16,Paid,161781.48,161781.48
+ORD-1119,2025-05-21,Neha Joshi,neha.joshi@mail.com,North,Stationery,Pen Set,15,311.02,Paid,4665.3,4665.3
+ORD-1322,2025-05-23,Priya Reddy,priya.reddy@mail.com,East,Electronics,Smartphone,4,24200.72,Refunded,96802.88,0.0
+ORD-1295,2025-05-24,Ananya Singh,ananya.singh@mail.com,North,Accessories,Backpack,2,1723.29,Paid,3446.58,3446.58
+ORD-1468,2025-05-25,Aarav Nair,aarav.nair@mail.com,South,Stationery,Notebook Pack,9,433.89,Paid,3905.01,3905.01
+ORD-1080,2025-05-26,Priya Mehta,priya.mehta@mail.com,East,Electronics,Headphones,4,3581.0,Paid,14324.0,14324.0
+ORD-1036,2025-05-26,Sneha Gupta,sneha.gupta@mail.com,North,Electronics,Laptop,5,51705.12,Paid,258525.6,258525.6
+ORD-1363,2025-05-26,Sneha Verma,sneha.verma@mail.com,East,Electronics,Smartphone,1,23614.53,Paid,23614.53,23614.53
+ORD-1247,2025-05-26,Rahul Gupta,rahul.gupta@mail.com,East,Furniture,Office Chair,1,7841.0,Pending,7841.0,7841.0
+ORD-1309,2025-06-01,Aarav Mehta,Unknown,East,Electronics,Laptop,2,54057.03,Paid,108114.06,108114.06
+ORD-1464,2025-06-01,Ananya Verma,ananya.verma@mail.com,South,Electronics,Smartphone,1,23119.65,Paid,23119.65,23119.65
+ORD-1426,2025-06-01,Vikram Singh,vikram.singh@mail.com,East,Accessories,Backpack,3,1841.28,Paid,5523.84,5523.84
+ORD-1466,2025-06-02,Pooja Mehta,Unknown,West,Furniture,Standing Desk,1,17135.61,Paid,17135.61,17135.61
+ORD-1278,2025-06-02,Aarav Sharma,aarav.sharma@mail.com,South,Stationery,Pen Set,12,318.47,Pending,3821.64,3821.64
+ORD-1279,2025-06-02,Pooja Mehta,pooja.mehta@mail.com,South,Furniture,Standing Desk,5,15948.28,Paid,79741.4,79741.4
+ORD-1161,2025-06-02,Aarav Gupta,aarav.gupta@mail.com,East,Accessories,Backpack,1,1782.0,Paid,1782.0,1782.0
+ORD-1449,2025-06-03,Karan Reddy,karan.reddy@mail.com,South,Furniture,Bookshelf,4,4985.55,Paid,19942.2,19942.2
+ORD-1383,2025-06-05,Arjun Kapoor,arjun.kapoor@mail.com,South,Furniture,Office Chair,3,7973.66,Paid,23920.98,23920.98
+ORD-1478,2025-06-05,Rohan Singh,Unknown,East,Furniture,Bookshelf,4,5167.18,Pending,20668.72,20668.72
+ORD-1324,2025-06-09,Aarav Nair,aarav.nair@mail.com,North,Stationery,Notebook Pack,9,451.66,Paid,4064.94,4064.94
+ORD-1062,2025-06-10,Rahul Gupta,rahul.gupta@mail.com,South,Furniture,Office Chair,1,8151.0,Pending,8151.0,8151.0
+ORD-1023,2025-06-10,Neha Iyer,Unknown,West,Electronics,Headphones,1,3461.17,Pending,3461.17,3461.17
+ORD-1006,2025-06-12,Rahul Sharma,rahul.sharma@mail.com,West,Accessories,Water Bottle,3,633.43,Paid,1900.29,1900.29
+ORD-1123,2025-06-12,Rahul Gupta,rahul.gupta@mail.com,South,Electronics,Smartphone,5,23652.0,Paid,118260.0,118260.0
+ORD-1342,2025-06-13,Aarav Gupta,aarav.gupta@mail.com,South,Accessories,Water Bottle,3,622.33,Paid,1866.99,1866.99
+ORD-1333,2025-06-14,Neha Sharma,neha.sharma@mail.com,West,Electronics,Headphones,3,3571.34,Paid,10714.02,10714.02
+ORD-1277,2025-06-15,Meera Joshi,meera.joshi@mail.com,North,Accessories,Water Bottle,12,653.04,Paid,7836.48,7836.48
+ORD-1139,2025-06-16,Priya Nair,priya.nair@mail.com,West,Stationery,Notebook Pack,12,441.44,Paid,5297.28,5297.28
+ORD-1101,2025-06-17,Ananya Singh,ananya.singh@mail.com,North,Furniture,Bookshelf,1,5364.85,Refunded,5364.85,0.0
+ORD-1041,2025-06-18,Pooja Reddy,pooja.reddy@mail.com,North,Stationery,Notebook Pack,3,437.11,Paid,1311.33,1311.33
+ORD-1235,2025-06-18,Neha Gupta,neha.gupta@mail.com,South,Furniture,Bookshelf,4,4972.28,Paid,19889.12,19889.12
+ORD-1021,2025-06-21,Neha Sharma,neha.sharma@mail.com,East,Accessories,Water Bottle,9,665.98,Paid,5993.82,5993.82
+ORD-1168,2025-06-22,Rohan Joshi,rohan.joshi@mail.com,East,Stationery,Pen Set,9,314.17,Pending,2827.53,2827.53
+ORD-1095,2025-06-24,Vikram Kapoor,vikram.kapoor@mail.com,West,Accessories,Water Bottle,15,647.62,Paid,9714.3,9714.3
+ORD-1367,2025-06-25,Priya Sharma,priya.sharma@mail.com,East,Accessories,Water Bottle,9,647.62,Paid,5828.58,5828.58
+ORD-1366,2025-06-25,Ananya Verma,ananya.verma@mail.com,South,Electronics,Laptop,3,53860.83,Paid,161582.49,161582.49
+ORD-1085,2025-06-27,Neha Joshi,neha.joshi@mail.com,East,Electronics,Headphones,1,3352.0,Unknown,3352.0,3352.0
+ORD-1018,2025-07-01,Rohan Kapoor,rohan.kapoor@mail.com,West,Accessories,Backpack,5,1878.53,Paid,9392.65,9392.65
+ORD-1179,2025-07-01,Aarav Singh,aarav.singh@mail.com,South,Accessories,Water Bottle,15,640.84,Paid,9612.6,9612.6
+ORD-1257,2025-07-03,Vikram Iyer,vikram.iyer@mail.com,North,Stationery,Notebook Pack,9,470.42,Pending,4233.78,4233.78
+ORD-1436,2025-07-03,Aarav Mehta,aarav.mehta@mail.com,West,Furniture,Standing Desk,1,16034.89,Paid,16034.89,16034.89
+ORD-1406,2025-07-05,Vikram Joshi,vikram.joshi@mail.com,North,Accessories,Backpack,2,1779.25,Paid,3558.5,3558.5
+ORD-1077,2025-07-07,Rahul Singh,rahul.singh@mail.com,East,Electronics,Smartphone,2,23845.93,Paid,47691.86,47691.86
+ORD-1183,2025-07-10,Karan Singh,karan.singh@mail.com,North,Accessories,Water Bottle,15,629.42,Pending,9441.3,9441.3
+ORD-1273,2025-07-10,Meera Singh,meera.singh@mail.com,East,Electronics,Laptop,1,51958.21,Pending,51958.21,51958.21
+ORD-1398,2025-07-11,Rahul Sharma,rahul.sharma@mail.com,West,Accessories,Backpack,2,1734.69,Pending,3469.38,3469.38
+ORD-1154,2025-07-12,Priya Iyer,priya.iyer@mail.com,East,Electronics,Headphones,3,3536.96,Paid,10610.88,10610.88
+ORD-1201,2025-07-13,Sneha Nair,sneha.nair@mail.com,North,Furniture,Bookshelf,4,5350.83,Paid,21403.32,21403.32
+ORD-1491,2025-07-13,Ananya Sharma,ananya.sharma@mail.com,North,Furniture,Bookshelf,1,5185.53,Refunded,5185.53,0.0
+ORD-1013,2025-07-13,Meera Verma,meera.verma@mail.com,North,Electronics,Laptop,4,52147.0,Paid,208588.0,208588.0
+ORD-1392,2025-07-14,Neha Sharma,neha.sharma@mail.com,North,Furniture,Standing Desk,2,16091.24,Paid,32182.48,32182.48
+ORD-1219,2025-07-15,Sneha Nair,sneha.nair@mail.com,North,Furniture,Office Chair,3,7575.69,Paid,22727.07,22727.07
+ORD-1146,2025-07-15,Rahul Verma,rahul.verma@mail.com,North,Stationery,Pen Set,15,327.16,Paid,4907.4,4907.4
+ORD-1231,2025-07-15,Priya Singh,priya.singh@mail.com,East,Furniture,Bookshelf,3,5225.18,Unknown,15675.54,15675.54
+ORD-1229,2025-07-16,Karan Joshi,Unknown,South,Stationery,Notebook Pack,15,440.23,Paid,6603.45,6603.45
+ORD-1410,2025-07-16,Vikram Reddy,vikram.reddy@mail.com,North,Electronics,Laptop,4,50147.57,Paid,200590.28,200590.28
+ORD-1227,2025-07-18,Neha Reddy,neha.reddy@mail.com,East,Electronics,Laptop,5,54203.0,Paid,271015.0,271015.0
+ORD-1160,2025-07-19,Vikram Singh,Unknown,West,Electronics,Laptop,5,49756.0,Paid,248780.0,248780.0
+ORD-1096,2025-07-19,Vikram Gupta,vikram.gupta@mail.com,South,Electronics,Laptop,1,50461.12,Refunded,50461.12,0.0
+ORD-1016,2025-07-21,Sneha Kapoor,sneha.kapoor@mail.com,East,Accessories,Water Bottle,3,670.1,Refunded,2010.3,0.0
+ORD-1443,2025-07-22,Priya Reddy,priya.reddy@mail.com,South,Electronics,Smartphone,1,25079.0,Paid,25079.0,25079.0
+ORD-1170,2025-07-23,Arjun Nair,Unknown,East,Furniture,Standing Desk,2,15840.59,Paid,31681.18,31681.18
+ORD-1153,2025-07-23,Sneha Gupta,sneha.gupta@mail.com,West,Electronics,Smartphone,1,24127.0,Paid,24127.0,24127.0
+ORD-1391,2025-07-23,Meera Gupta,Unknown,East,Furniture,Bookshelf,1,5389.84,Paid,5389.84,5389.84
+ORD-1082,2025-07-25,Pooja Mehta,pooja.mehta@mail.com,South,Electronics,Smartphone,2,24734.65,Paid,49469.3,49469.3
+ORD-1373,2025-07-26,Pooja Singh,pooja.singh@mail.com,North,Furniture,Bookshelf,2,5190.219999999999,Paid,10380.44,10380.44
+ORD-1486,2025-07-27,Rohan Iyer,Unknown,East,Accessories,Water Bottle,9,664.44,Paid,5979.96,5979.96
+ORD-1269,2025-07-27,Ananya Joshi,ananya.joshi@mail.com,East,Stationery,Notebook Pack,15,432.12,Paid,6481.8,6481.8
+ORD-1371,2025-08-03,Aarav Iyer,aarav.iyer@mail.com,North,Electronics,Smartphone,4,23628.36,Paid,94513.44,94513.44
+ORD-1214,2025-08-03,Neha Gupta,neha.gupta@mail.com,East,Furniture,Office Chair,3,7824.64,Paid,23473.92,23473.92
+ORD-1088,2025-08-03,Neha Joshi,neha.joshi@mail.com,West,Accessories,Backpack,3,1711.46,Paid,5134.38,5134.38
+ORD-1394,2025-08-03,Priya Singh,priya.singh@mail.com,North,Accessories,Backpack,2,1881.92,Paid,3763.84,3763.84
+ORD-1132,2025-08-03,Vikram Kapoor,vikram.kapoor@mail.com,East,Stationery,Pen Set,3,322.17,Refunded,966.51,0.0
+ORD-1001,2025-08-04,Arjun Sharma,arjun.sharma@mail.com,South,Electronics,Smartphone,1,22969.01,Paid,22969.01,22969.01
+ORD-1480,2025-08-05,Rohan Kapoor,rohan.kapoor@mail.com,East,Electronics,Smartphone,5,23240.31,Paid,116201.55,116201.55
+ORD-1131,2025-08-05,Karan Singh,karan.singh@mail.com,West,Furniture,Office Chair,3,7840.29,Paid,23520.87,23520.87
+ORD-1212,2025-08-06,Sneha Nair,sneha.nair@mail.com,South,Accessories,Backpack,3,1831.88,Unknown,5495.64,5495.64
+ORD-1217,2025-08-06,Meera Iyer,meera.iyer@mail.com,North,Stationery,Notebook Pack,9,450.52,Paid,4054.68,4054.68
+ORD-1493,2025-08-07,Pooja Sharma,pooja.sharma@mail.com,East,Electronics,Smartphone,2,23424.43,Pending,46848.86,46848.86
+ORD-1437,2025-08-07,Arjun Verma,arjun.verma@mail.com,West,Furniture,Standing Desk,3,16585.44,Paid,49756.32,49756.32
+ORD-1122,2025-08-08,Meera Singh,meera.singh@mail.com,North,Stationery,Pen Set,15,335.1,Paid,5026.5,5026.5
+ORD-1368,2025-08-09,Meera Kapoor,meera.kapoor@mail.com,North,Furniture,Bookshelf,1,5431.59,Paid,5431.59,5431.59
+ORD-1015,2025-08-10,Arjun Sharma,arjun.sharma@mail.com,South,Electronics,Headphones,2,3473.11,Pending,6946.22,6946.22
+ORD-1056,2025-08-11,Vikram Singh,vikram.singh@mail.com,South,Electronics,Laptop,3,52147.0,Paid,156441.0,156441.0
+ORD-1365,2025-08-11,Rahul Mehta,rahul.mehta@mail.com,East,Electronics,Laptop,5,50793.14,Paid,253965.7,253965.7
+ORD-1087,2025-08-12,Pooja Singh,pooja.singh@mail.com,South,Accessories,Backpack,2,1812.16,Paid,3624.32,3624.32
+ORD-1414,2025-08-13,Pooja Mehta,pooja.mehta@mail.com,West,Furniture,Bookshelf,5,5073.37,Paid,25366.85,25366.85
+ORD-1173,2025-08-13,Pooja Nair,pooja.nair@mail.com,North,Accessories,Backpack,4,1822.0,Paid,7288.0,7288.0
+ORD-1213,2025-08-13,Rohan Nair,rohan.nair@mail.com,South,Furniture,Standing Desk,3,15826.43,Paid,47479.29,47479.29
+ORD-1205,2025-08-14,Unknown,aarav.iyer@mail.com,East,Furniture,Standing Desk,1,15816.84,Paid,15816.84,15816.84
+ORD-1094,2025-08-14,Unknown,arjun.mehta@mail.com,East,Electronics,Smartphone,4,23126.12,Pending,92504.48,92504.48
+ORD-1275,2025-08-15,Rahul Reddy,Unknown,East,Furniture,Standing Desk,3,16686.63,Paid,50059.89,50059.89
+ORD-1417,2025-08-15,Pooja Verma,Unknown,North,Furniture,Office Chair,3,7835.145,Unknown,23505.44,23505.44
+ORD-1472,2025-08-16,Aarav Reddy,aarav.reddy@mail.com,West,Furniture,Standing Desk,2,15785.48,Pending,31570.96,31570.96
+ORD-1407,2025-08-16,Arjun Nair,arjun.nair@mail.com,East,Stationery,Pen Set,12,320.1,Paid,3841.2,3841.2
+ORD-1237,2025-08-16,Pooja Joshi,pooja.joshi@mail.com,West,Accessories,Backpack,1,1879.0,Paid,1879.0,1879.0
+ORD-1046,2025-08-18,Neha Singh,neha.singh@mail.com,South,Electronics,Laptop,3,52362.0,Pending,157086.0,157086.0
+ORD-1260,2025-08-20,Aarav Mehta,aarav.mehta@mail.com,East,Accessories,Backpack,5,1838.45,Refunded,9192.25,0.0
+ORD-1019,2025-08-20,Meera Joshi,Unknown,North,Electronics,Headphones,1,3532.0,Unknown,3532.0,3532.0
+ORD-1400,2025-08-21,Rohan Joshi,Unknown,East,Accessories,Backpack,1,1727.04,Paid,1727.04,1727.04
+ORD-1261,2025-08-22,Rahul Gupta,rahul.gupta@mail.com,South,Furniture,Standing Desk,2,16448.94,Paid,32897.88,32897.88
+ORD-1089,2025-08-22,Sneha Nair,sneha.nair@mail.com,West,Electronics,Smartphone,5,24467.59,Paid,122337.95,122337.95
+ORD-1299,2025-08-22,Sneha Kapoor,Unknown,South,Stationery,Notebook Pack,12,437.11,Paid,5245.32,5245.32
+ORD-1242,2025-08-22,Ananya Iyer,ananya.iyer@mail.com,South,Furniture,Bookshelf,1,5206.0,Paid,5206.0,5206.0
+ORD-1197,2025-08-22,Meera Sharma,meera.sharma@mail.com,South,Furniture,Office Chair,2,7550.0,Paid,15100.0,15100.0
+ORD-1033,2025-08-22,Ananya Verma,ananya.verma@mail.com,South,Furniture,Standing Desk,1,16150.74,Paid,16150.74,16150.74
+ORD-1353,2025-08-23,Rahul Gupta,rahul.gupta@mail.com,South,Furniture,Standing Desk,3,16260.64,Paid,48781.92,48781.92
+ORD-1425,2025-08-23,Rohan Singh,rohan.singh@mail.com,South,Furniture,Bookshelf,4,5375.49,Paid,21501.96,21501.96
+ORD-1433,2025-08-24,Neha Singh,neha.singh@mail.com,South,Stationery,Pen Set,12,333.41,Paid,4000.92,4000.92
+ORD-1228,2025-08-24,Arjun Kapoor,arjun.kapoor@mail.com,East,Electronics,Headphones,5,3349.08,Paid,16745.4,16745.4
+ORD-1298,2025-08-24,Karan Sharma,karan.sharma@mail.com,West,Electronics,Headphones,5,3396.87,Paid,16984.35,16984.35
+ORD-1374,2025-08-24,Meera Sharma,meera.sharma@mail.com,South,Stationery,Pen Set,15,334.13,Pending,5011.95,5011.95
+ORD-1489,2025-08-24,Neha Nair,neha.nair@mail.com,South,Accessories,Water Bottle,9,653.0,Paid,5877.0,5877.0
+ORD-1098,2025-08-25,Priya Gupta,Unknown,South,Furniture,Bookshelf,5,5401.04,Paid,27005.2,27005.2
+ORD-1352,2025-08-25,Pooja Sharma,pooja.sharma@mail.com,East,Accessories,Backpack,2,1795.0,Paid,3590.0,3590.0
+ORD-1267,2025-08-26,Arjun Singh,arjun.singh@mail.com,West,Electronics,Headphones,3,3383.03,Paid,10149.09,10149.09
+ORD-1208,2025-08-27,Sneha Mehta,sneha.mehta@mail.com,South,Electronics,Smartphone,3,25056.0,Paid,75168.0,75168.0
+ORD-1348,2025-08-27,Sneha Verma,sneha.verma@mail.com,West,Accessories,Backpack,5,1876.99,Unknown,9384.95,9384.95
+ORD-1387,2025-09-02,Unknown,vikram.kapoor@mail.com,West,Stationery,Notebook Pack,6,446.92,Paid,2681.52,2681.52
+ORD-1159,2025-09-02,Rohan Mehta,rohan.mehta@mail.com,East,Accessories,Backpack,1,1837.59,Paid,1837.59,1837.59
+ORD-1207,2025-09-03,Vikram Verma,vikram.verma@mail.com,West,Electronics,Smartphone,2,23444.0,Pending,46888.0,46888.0
+ORD-1045,2025-09-03,Meera Verma,Unknown,North,Furniture,Bookshelf,4,5157.76,Paid,20631.04,20631.04
+ORD-1494,2025-09-04,Sneha Gupta,sneha.gupta@mail.com,South,Electronics,Headphones,1,3554.58,Pending,3554.58,3554.58
+ORD-1266,2025-09-04,Meera Nair,meera.nair@mail.com,North,Furniture,Bookshelf,1,5207.13,Paid,5207.13,5207.13
+ORD-1284,2025-09-05,Ananya Mehta,ananya.mehta@mail.com,North,Electronics,Headphones,2,3413.89,Paid,6827.78,6827.78
+ORD-1243,2025-09-06,Meera Iyer,meera.iyer@mail.com,East,Furniture,Office Chair,2,7791.64,Paid,15583.28,15583.28
+ORD-1111,2025-09-06,Meera Kapoor,Unknown,East,Stationery,Notebook Pack,15,438.0,Pending,6570.0,6570.0
+ORD-1460,2025-09-07,Ananya Nair,ananya.nair@mail.com,West,Accessories,Backpack,3,1848.87,Paid,5546.61,5546.61
+ORD-1364,2025-09-08,Priya Kapoor,priya.kapoor@mail.com,North,Stationery,Pen Set,12,319.05,Pending,3828.6,3828.6
+ORD-1104,2025-09-08,Rohan Iyer,rohan.iyer@mail.com,South,Electronics,Headphones,2,3538.0,Unknown,7076.0,7076.0
+ORD-1011,2025-09-09,Ananya Verma,ananya.verma@mail.com,South,Stationery,Notebook Pack,12,456.16,Paid,5473.92,5473.92
+ORD-1311,2025-09-09,Pooja Nair,pooja.nair@mail.com,North,Electronics,Smartphone,2,23443.53,Paid,46887.06,46887.06
+ORD-1344,2025-09-09,Neha Reddy,neha.reddy@mail.com,West,Electronics,Smartphone,2,23358.41,Paid,46716.82,46716.82
+ORD-1313,2025-09-11,Neha Verma,neha.verma@mail.com,South,Electronics,Laptop,1,53252.09,Paid,53252.09,53252.09
+ORD-1202,2025-09-12,Sneha Iyer,Unknown,East,Electronics,Laptop,5,53131.0,Paid,265655.0,265655.0
+ORD-1190,2025-09-12,Vikram Singh,vikram.singh@mail.com,West,Electronics,Headphones,4,3495.66,Paid,13982.64,13982.64
+ORD-1271,2025-09-12,Arjun Gupta,arjun.gupta@mail.com,South,Furniture,Standing Desk,4,16662.94,Paid,66651.76,66651.76
+ORD-1337,2025-09-13,Rohan Mehta,rohan.mehta@mail.com,East,Furniture,Office Chair,2,7676.98,Paid,15353.96,15353.96
+ORD-1469,2025-09-13,Rohan Verma,rohan.verma@mail.com,West,Electronics,Headphones,5,3350.24,Paid,16751.2,16751.2
+ORD-1196,2025-09-13,Rohan Singh,rohan.singh@mail.com,West,Furniture,Office Chair,3,7481.06,Refunded,22443.18,0.0
+ORD-1248,2025-09-14,Neha Joshi,neha.joshi@mail.com,East,Electronics,Headphones,2,3432.34,Paid,6864.68,6864.68
+ORD-1047,2025-09-14,Karan Kapoor,karan.kapoor@mail.com,North,Stationery,Notebook Pack,12,456.37,Paid,5476.44,5476.44
+ORD-1282,2025-09-15,Karan Gupta,karan.gupta@mail.com,East,Accessories,Water Bottle,15,631.15,Paid,9467.25,9467.25
+ORD-1071,2025-09-15,Rohan Reddy,rohan.reddy@mail.com,East,Electronics,Headphones,2,3433.26,Paid,6866.52,6866.52
+ORD-1044,2025-09-16,Meera Gupta,meera.gupta@mail.com,East,Electronics,Headphones,3,3586.0,Paid,10758.0,10758.0
+ORD-1234,2025-09-16,Arjun Kapoor,arjun.kapoor@mail.com,East,Furniture,Standing Desk,5,16677.28,Pending,83386.4,83386.4
+ORD-1456,2025-09-16,Ananya Joshi,ananya.joshi@mail.com,South,Furniture,Office Chair,2,7436.91,Paid,14873.82,14873.82
+ORD-1145,2025-09-18,Rahul Nair,rahul.nair@mail.com,East,Electronics,Headphones,5,3567.53,Pending,17837.65,17837.65
+ORD-1413,2025-09-18,Neha Singh,neha.singh@mail.com,North,Furniture,Office Chair,3,7847.0,Pending,23541.0,23541.0
+ORD-1118,2025-09-20,Arjun Sharma,Unknown,South,Accessories,Water Bottle,15,629.0,Paid,9435.0,9435.0
+ORD-1012,2025-09-21,Rohan Mehta,Unknown,West,Stationery,Notebook Pack,9,452.48,Paid,4072.32,4072.32
+ORD-1040,2025-09-21,Karan Mehta,karan.mehta@mail.com,East,Electronics,Smartphone,5,23955.0,Pending,119775.0,119775.0
+ORD-1300,2025-09-22,Rahul Iyer,rahul.iyer@mail.com,East,Furniture,Standing Desk,3,16570.28,Paid,49710.84,49710.84
+ORD-1479,2025-09-23,Arjun Gupta,arjun.gupta@mail.com,West,Stationery,Notebook Pack,9,453.86,Paid,4084.74,4084.74
+ORD-1317,2025-09-25,Aarav Gupta,aarav.gupta@mail.com,East,Electronics,Smartphone,4,24496.0,Paid,97984.0,97984.0
+ORD-1330,2025-09-26,Karan Nair,karan.nair@mail.com,West,Accessories,Backpack,1,1877.26,Paid,1877.26,1877.26
+ORD-1216,2025-09-26,Neha Reddy,neha.reddy@mail.com,South,Electronics,Smartphone,2,24383.0,Paid,48766.0,48766.0
+ORD-1109,2025-09-27,Priya Nair,priya.nair@mail.com,North,Accessories,Water Bottle,3,674.81,Pending,2024.43,2024.43
+ORD-1249,2025-09-27,Vikram Gupta,vikram.gupta@mail.com,North,Furniture,Bookshelf,5,5102.0,Paid,25510.0,25510.0
+ORD-1133,2025-09-27,Arjun Mehta,arjun.mehta@mail.com,South,Stationery,Notebook Pack,15,472.48,Paid,7087.2,7087.2
+ORD-1014,2025-09-27,Meera Mehta,meera.mehta@mail.com,East,Stationery,Pen Set,6,321.33,Paid,1927.98,1927.98
+ORD-1370,2025-10-01,Meera Singh,meera.singh@mail.com,West,Electronics,Laptop,4,50935.0,Paid,203740.0,203740.0
+ORD-1441,2025-10-01,Vikram Kapoor,vikram.kapoor@mail.com,East,Furniture,Office Chair,2,7582.97,Paid,15165.94,15165.94
+ORD-1142,2025-10-01,Meera Kapoor,meera.kapoor@mail.com,South,Accessories,Backpack,5,1820.0,Pending,9100.0,9100.0
+ORD-1320,2025-10-02,Priya Joshi,priya.joshi@mail.com,South,Electronics,Headphones,5,3473.11,Refunded,17365.55,0.0
+ORD-1312,2025-10-02,Aarav Iyer,aarav.iyer@mail.com,North,Accessories,Backpack,5,1802.04,Paid,9010.2,9010.2
+ORD-1167,2025-10-02,Karan Reddy,karan.reddy@mail.com,East,Electronics,Laptop,1,53492.13,Paid,53492.13,53492.13
+ORD-1055,2025-10-04,Aarav Mehta,aarav.mehta@mail.com,South,Furniture,Standing Desk,3,16884.84,Paid,50654.52,50654.52
+ORD-1418,2025-10-04,Rohan Verma,rohan.verma@mail.com,South,Electronics,Headphones,4,3485.05,Paid,13940.2,13940.2
+ORD-1389,2025-10-04,Sneha Kapoor,Unknown,West,Electronics,Laptop,4,49730.66,Paid,198922.64,198922.64
+ORD-1070,2025-10-04,Pooja Nair,pooja.nair@mail.com,North,Electronics,Smartphone,2,24985.69,Paid,49971.38,49971.38
+ORD-1059,2025-10-04,Vikram Singh,vikram.singh@mail.com,East,Electronics,Headphones,1,3357.5,Unknown,3357.5,3357.5
+ORD-1108,2025-10-04,Karan Mehta,karan.mehta@mail.com,South,Furniture,Standing Desk,4,15958.34,Paid,63833.36,63833.36
+ORD-1172,2025-10-05,Karan Sharma,karan.sharma@mail.com,North,Stationery,Notebook Pack,12,439.09,Paid,5269.08,5269.08
+ORD-1319,2025-10-06,Unknown,priya.reddy@mail.com,East,Electronics,Smartphone,1,23097.0,Paid,23097.0,23097.0
+ORD-1030,2025-10-06,Arjun Sharma,arjun.sharma@mail.com,West,Accessories,Backpack,3,1754.0,Paid,5262.0,5262.0
+ORD-1058,2025-10-07,Ananya Joshi,Unknown,West,Furniture,Standing Desk,2,16944.36,Paid,33888.72,33888.72
+ORD-1211,2025-10-09,Karan Reddy,karan.reddy@mail.com,North,Accessories,Water Bottle,12,639.14,Paid,7669.68,7669.68
+ORD-1405,2025-10-09,Aarav Gupta,aarav.gupta@mail.com,West,Stationery,Pen Set,3,319.05,Pending,957.15,957.15
+ORD-1192,2025-10-09,Rohan Gupta,Unknown,North,Accessories,Water Bottle,9,671.77,Paid,6045.93,6045.93
+ORD-1090,2025-10-09,Pooja Mehta,pooja.mehta@mail.com,East,Electronics,Headphones,4,3540.59,Paid,14162.36,14162.36
+ORD-1424,2025-10-10,Karan Mehta,karan.mehta@mail.com,West,Accessories,Backpack,2,1733.98,Pending,3467.96,3467.96
+ORD-1150,2025-10-10,Priya Joshi,priya.joshi@mail.com,South,Stationery,Pen Set,3,323.0,Paid,969.0,969.0
+ORD-1230,2025-10-11,Priya Kapoor,priya.kapoor@mail.com,North,Accessories,Water Bottle,6,672.09,Pending,4032.54,4032.54
+ORD-1223,2025-10-11,Rohan Joshi,rohan.joshi@mail.com,South,Furniture,Office Chair,4,7885.0,Pending,31540.0,31540.0
+ORD-1427,2025-10-11,Sneha Reddy,sneha.reddy@mail.com,South,Accessories,Water Bottle,6,666.1,Paid,3996.6,3996.6
+ORD-1401,2025-10-11,Vikram Kapoor,vikram.kapoor@mail.com,East,Accessories,Backpack,4,1752.02,Paid,7008.08,7008.08
+ORD-1254,2025-10-12,Karan Mehta,karan.mehta@mail.com,South,Furniture,Standing Desk,2,16501.76,Unknown,33003.52,33003.52
+ORD-1067,2025-10-14,Aarav Iyer,aarav.iyer@mail.com,East,Accessories,Backpack,1,1761.83,Paid,1761.83,1761.83
+ORD-1134,2025-10-14,Meera Verma,meera.verma@mail.com,North,Electronics,Headphones,4,3521.92,Refunded,14087.68,0.0
+ORD-1209,2025-10-14,Sneha Verma,sneha.verma@mail.com,West,Electronics,Headphones,1,3638.57,Paid,3638.57,3638.57
+ORD-1156,2025-10-15,Meera Mehta,meera.mehta@mail.com,East,Accessories,Water Bottle,6,657.59,Pending,3945.54,3945.54
+ORD-1409,2025-10-15,Pooja Iyer,Unknown,East,Electronics,Laptop,1,52409.96,Paid,52409.96,52409.96
+ORD-1037,2025-10-16,Vikram Mehta,vikram.mehta@mail.com,North,Furniture,Standing Desk,3,15957.0,Paid,47871.0,47871.0
+ORD-1149,2025-10-16,Rahul Joshi,rahul.joshi@mail.com,North,Electronics,Laptop,3,52377.48,Paid,157132.44,157132.44
+ORD-1358,2025-10-17,Rohan Nair,Unknown,East,Electronics,Laptop,2,50208.0,Paid,100416.0,100416.0
+ORD-1064,2025-10-17,Arjun Kapoor,Unknown,West,Stationery,Pen Set,15,308.4,Paid,4626.0,4626.0
+ORD-1143,2025-10-18,Meera Reddy,meera.reddy@mail.com,West,Electronics,Laptop,4,53762.82,Pending,215051.28,215051.28
+ORD-1264,2025-10-18,Rahul Reddy,rahul.reddy@mail.com,North,Stationery,Pen Set,15,311.35,Paid,4670.25,4670.25
+ORD-1444,2025-10-18,Aarav Joshi,aarav.joshi@mail.com,West,Electronics,Headphones,3,3654.22,Paid,10962.66,10962.66
+ORD-1347,2025-10-19,Arjun Sharma,arjun.sharma@mail.com,East,Accessories,Backpack,4,1840.45,Paid,7361.8,7361.8
+ORD-1445,2025-10-19,Priya Kapoor,priya.kapoor@mail.com,North,Stationery,Pen Set,3,314.0,Paid,942.0,942.0
+ORD-1263,2025-10-19,Aarav Mehta,aarav.mehta@mail.com,South,Stationery,Pen Set,12,335.4,Paid,4024.8,4024.8
+ORD-1073,2025-10-19,Aarav Gupta,aarav.gupta@mail.com,East,Furniture,Bookshelf,5,5341.0,Paid,26705.0,26705.0
+ORD-1176,2025-10-19,Karan Singh,karan.singh@mail.com,North,Furniture,Office Chair,1,7693.24,Paid,7693.24,7693.24
+ORD-1225,2025-10-20,Vikram Kapoor,vikram.kapoor@mail.com,West,Stationery,Notebook Pack,9,462.68,Paid,4164.12,4164.12
+ORD-1458,2025-10-20,Karan Verma,karan.verma@mail.com,North,Accessories,Backpack,4,1736.0,Paid,6944.0,6944.0
+ORD-1380,2025-10-20,Vikram Joshi,vikram.joshi@mail.com,East,Electronics,Laptop,5,51791.8,Refunded,258959.0,0.0
+ORD-1024,2025-10-20,Rohan Sharma,rohan.sharma@mail.com,West,Stationery,Pen Set,15,332.68,Paid,4990.2,4990.2
+ORD-1467,2025-10-21,Ananya Mehta,ananya.mehta@mail.com,West,Electronics,Laptop,3,51986.86,Paid,155960.58,155960.58
+ORD-1155,2025-10-21,Neha Singh,neha.singh@mail.com,North,Stationery,Pen Set,15,304.58,Refunded,4568.7,0.0
+ORD-1050,2025-10-22,Vikram Joshi,Unknown,West,Furniture,Standing Desk,1,17100.68,Paid,17100.68,17100.68
+ORD-1038,2025-10-22,Karan Joshi,karan.joshi@mail.com,South,Electronics,Headphones,1,3393.0,Paid,3393.0,3393.0
+ORD-1403,2025-10-23,Arjun Iyer,Unknown,South,Electronics,Headphones,4,3349.74,Paid,13398.96,13398.96
+ORD-1244,2025-10-23,Priya Nair,priya.nair@mail.com,South,Electronics,Smartphone,3,23951.42,Paid,71854.26,71854.26
+ORD-1296,2025-10-23,Arjun Singh,arjun.singh@mail.com,South,Electronics,Smartphone,2,23706.5,Paid,47413.0,47413.0
+ORD-1372,2025-10-23,Meera Sharma,meera.sharma@mail.com,South,Accessories,Water Bottle,9,634.0,Paid,5706.0,5706.0
+ORD-1187,2025-10-24,Arjun Joshi,arjun.joshi@mail.com,North,Stationery,Notebook Pack,3,454.71,Paid,1364.13,1364.13
+ORD-1052,2025-10-24,Rahul Mehta,rahul.mehta@mail.com,South,Accessories,Backpack,5,1736.89,Refunded,8684.45,0.0
+ORD-1112,2025-10-24,Pooja Gupta,pooja.gupta@mail.com,South,Accessories,Water Bottle,3,625.63,Paid,1876.89,1876.89
+ORD-1092,2025-10-25,Neha Kapoor,neha.kapoor@mail.com,West,Furniture,Office Chair,2,7926.0,Paid,15852.0,15852.0
+ORD-1009,2025-10-25,Arjun Reddy,arjun.reddy@mail.com,West,Furniture,Standing Desk,4,16442.16,Paid,65768.64,65768.64
+ORD-1204,2025-11-01,Rahul Sharma,rahul.sharma@mail.com,West,Furniture,Bookshelf,4,5228.66,Refunded,20914.64,0.0
+ORD-1356,2025-11-01,Sneha Sharma,sneha.sharma@mail.com,North,Electronics,Laptop,2,53896.43,Paid,107792.86,107792.86
+ORD-1256,2025-11-02,Rahul Joshi,rahul.joshi@mail.com,East,Furniture,Standing Desk,3,15812.0,Paid,47436.0,47436.0
+ORD-1158,2025-11-02,Rahul Kapoor,rahul.kapoor@mail.com,East,Stationery,Pen Set,3,319.0,Paid,957.0,957.0
+ORD-1166,2025-11-03,Rahul Kapoor,rahul.kapoor@mail.com,South,Stationery,Notebook Pack,6,432.26,Pending,2593.56,2593.56
+ORD-1323,2025-11-04,Aarav Iyer,aarav.iyer@mail.com,East,Stationery,Notebook Pack,3,466.83,Paid,1400.49,1400.49
+ORD-1326,2025-11-04,Ananya Verma,ananya.verma@mail.com,North,Stationery,Pen Set,9,317.92,Paid,2861.28,2861.28
+ORD-1241,2025-11-05,Neha Singh,neha.singh@mail.com,West,Electronics,Headphones,5,3553.63,Pending,17768.15,17768.15
+ORD-1151,2025-11-05,Priya Singh,priya.singh@mail.com,West,Accessories,Backpack,5,1861.02,Paid,9305.1,9305.1
+ORD-1350,2025-11-06,Priya Gupta,priya.gupta@mail.com,East,Electronics,Smartphone,5,25060.0,Refunded,125300.0,0.0
+ORD-1379,2025-11-06,Sneha Nair,sneha.nair@mail.com,South,Furniture,Bookshelf,3,5080.0,Pending,15240.0,15240.0
+ORD-1376,2025-11-07,Ananya Verma,ananya.verma@mail.com,East,Accessories,Backpack,5,1768.0,Paid,8840.0,8840.0
+ORD-1305,2025-11-07,Arjun Joshi,arjun.joshi@mail.com,South,Electronics,Smartphone,4,23349.04,Paid,93396.16,93396.16
+ORD-1084,2025-11-07,Pooja Joshi,pooja.joshi@mail.com,North,Electronics,Smartphone,2,23961.0,Paid,47922.0,47922.0
+ORD-1339,2025-11-08,Rohan Reddy,rohan.reddy@mail.com,East,Electronics,Smartphone,2,24065.16,Paid,48130.32,48130.32
+ORD-1434,2025-11-08,Sneha Reddy,sneha.reddy@mail.com,South,Furniture,Standing Desk,1,16562.47,Paid,16562.47,16562.47
+ORD-1017,2025-11-08,Sneha Joshi,sneha.joshi@mail.com,North,Furniture,Bookshelf,3,5443.17,Paid,16329.51,16329.51
+ORD-1137,2025-11-08,Arjun Singh,arjun.singh@mail.com,West,Furniture,Bookshelf,3,5013.63,Paid,15040.89,15040.89
+ORD-1226,2025-11-09,Arjun Reddy,arjun.reddy@mail.com,East,Furniture,Standing Desk,4,15878.49,Pending,63513.96,63513.96
+ORD-1107,2025-11-09,Arjun Mehta,arjun.mehta@mail.com,North,Furniture,Bookshelf,2,5237.0,Paid,10474.0,10474.0
+ORD-1499,2025-11-09,Neha Joshi,neha.joshi@mail.com,West,Accessories,Water Bottle,9,668.98,Paid,6020.82,6020.82
+ORD-1419,2025-11-10,Aarav Iyer,aarav.iyer@mail.com,South,Stationery,Pen Set,15,311.09,Pending,4666.35,4666.35
+ORD-1291,2025-11-11,Rahul Mehta,Unknown,West,Electronics,Headphones,3,3416.58,Paid,10249.74,10249.74
+ORD-1210,2025-11-11,Arjun Kapoor,arjun.kapoor@mail.com,East,Electronics,Smartphone,4,24864.52,Paid,99458.08,99458.08
+ORD-1060,2025-11-12,Meera Sharma,meera.sharma@mail.com,West,Accessories,Backpack,3,1858.48,Paid,5575.44,5575.44
+ORD-1029,2025-11-12,Unknown,Unknown,East,Furniture,Standing Desk,3,16146.04,Pending,48438.12,48438.12
+ORD-1412,2025-11-12,Rohan Gupta,rohan.gupta@mail.com,North,Accessories,Water Bottle,12,670.59,Paid,8047.08,8047.08
+ORD-1477,2025-11-12,Aarav Gupta,aarav.gupta@mail.com,East,Accessories,Backpack,4,1760.57,Paid,7042.28,7042.28
+ORD-1007,2025-11-12,Rohan Nair,rohan.nair@mail.com,East,Stationery,Notebook Pack,3,434.84,Pending,1304.52,1304.52
+ORD-1382,2025-11-12,Rahul Verma,rahul.verma@mail.com,South,Electronics,Smartphone,3,24013.6,Paid,72040.8,72040.8
+ORD-1432,2025-11-14,Priya Gupta,priya.gupta@mail.com,South,Furniture,Standing Desk,1,16541.87,Paid,16541.87,16541.87
+ORD-1002,2025-11-14,Pooja Iyer,pooja.iyer@mail.com,South,Furniture,Standing Desk,2,16472.98,Paid,32945.96,32945.96
+ORD-1428,2025-11-15,Pooja Verma,pooja.verma@mail.com,West,Accessories,Backpack,5,1759.38,Refunded,8796.9,0.0
+ORD-1325,2025-11-15,Priya Mehta,priya.mehta@mail.com,North,Furniture,Bookshelf,2,5090.29,Paid,10180.58,10180.58
+ORD-1138,2025-11-16,Ananya Reddy,ananya.reddy@mail.com,West,Accessories,Backpack,5,1710.0,Paid,8550.0,8550.0
+ORD-1280,2025-11-17,Pooja Sharma,pooja.sharma@mail.com,East,Furniture,Office Chair,2,7876.61,Paid,15753.22,15753.22
+ORD-1106,2025-11-17,Vikram Mehta,vikram.mehta@mail.com,North,Stationery,Pen Set,9,326.73,Paid,2940.57,2940.57
+ORD-1222,2025-11-18,Vikram Verma,vikram.verma@mail.com,North,Accessories,Backpack,4,1758.29,Paid,7033.16,7033.16
+ORD-1200,2025-11-18,Vikram Nair,vikram.nair@mail.com,West,Accessories,Water Bottle,3,637.0,Paid,1911.0,1911.0
+ORD-1099,2025-11-18,Rahul Joshi,rahul.joshi@mail.com,South,Electronics,Smartphone,3,24711.0,Paid,74133.0,74133.0
+ORD-1292,2025-11-19,Neha Joshi,neha.joshi@mail.com,West,Furniture,Office Chair,4,8096.0,Pending,32384.0,32384.0
+ORD-1177,2025-11-19,Sneha Mehta,sneha.mehta@mail.com,West,Stationery,Pen Set,6,305.76,Paid,1834.56,1834.56
+ORD-1471,2025-11-20,Arjun Kapoor,arjun.kapoor@mail.com,North,Furniture,Bookshelf,3,5364.25,Paid,16092.75,16092.75
+ORD-1483,2025-11-21,Arjun Sharma,Unknown,West,Stationery,Notebook Pack,15,440.0,Refunded,6600.0,0.0
+ORD-1328,2025-11-21,Priya Verma,priya.verma@mail.com,North,Electronics,Laptop,5,52948.71,Paid,264743.55,264743.55
+ORD-1025,2025-11-22,Pooja Joshi,pooja.joshi@mail.com,South,Furniture,Standing Desk,1,17204.27,Pending,17204.27,17204.27
+ORD-1422,2025-11-22,Priya Reddy,priya.reddy@mail.com,East,Electronics,Headphones,5,3489.0,Paid,17445.0,17445.0
+ORD-1385,2025-11-23,Sneha Reddy,sneha.reddy@mail.com,West,Electronics,Smartphone,3,22821.7,Paid,68465.1,68465.1
+ORD-1026,2025-11-23,Karan Iyer,karan.iyer@mail.com,West,Electronics,Smartphone,2,23576.28,Pending,47152.56,47152.56
+ORD-1475,2025-11-23,Karan Nair,karan.nair@mail.com,North,Electronics,Headphones,5,3491.83,Paid,17459.15,17459.15
+ORD-1043,2025-11-23,Meera Reddy,meera.reddy@mail.com,North,Accessories,Water Bottle,3,633.49,Paid,1900.47,1900.47
+ORD-1349,2025-11-23,Priya Mehta,priya.mehta@mail.com,South,Accessories,Backpack,4,1868.42,Refunded,7473.68,0.0
+ORD-1463,2025-11-25,Ananya Sharma,ananya.sharma@mail.com,South,Stationery,Notebook Pack,15,470.57,Paid,7058.55,7058.55
+ORD-1290,2025-11-25,Karan Iyer,karan.iyer@mail.com,West,Accessories,Water Bottle,6,665.31,Paid,3991.86,3991.86
+ORD-1331,2025-11-26,Priya Verma,priya.verma@mail.com,North,Electronics,Laptop,2,51941.13,Paid,103882.26,103882.26
+ORD-1393,2025-11-26,Rahul Sharma,rahul.sharma@mail.com,South,Furniture,Bookshelf,1,5011.35,Paid,5011.35,5011.35
+ORD-1390,2025-11-26,Rohan Sharma,rohan.sharma@mail.com,East,Furniture,Standing Desk,2,16019.88,Paid,32039.76,32039.76
+ORD-1340,2025-11-27,Neha Sharma,neha.sharma@mail.com,South,Furniture,Office Chair,5,8124.42,Paid,40622.1,40622.1
+ORD-1224,2025-11-27,Aarav Joshi,aarav.joshi@mail.com,North,Accessories,Backpack,4,1744.54,Paid,6978.16,6978.16
+ORD-1259,2025-11-27,Rohan Iyer,rohan.iyer@mail.com,West,Furniture,Standing Desk,3,16294.1,Paid,48882.3,48882.3
+ORD-1175,2025-11-27,Vikram Iyer,vikram.iyer@mail.com,South,Stationery,Pen Set,9,322.88,Paid,2905.92,2905.92
+ORD-1270,2025-11-27,Rahul Singh,rahul.singh@mail.com,East,Accessories,Backpack,2,1794.81,Paid,3589.62,3589.62
+ORD-1221,2025-12-01,Rohan Nair,rohan.nair@mail.com,East,Electronics,Laptop,4,53772.0,Paid,215088.0,215088.0
+ORD-1497,2025-12-01,Pooja Sharma,pooja.sharma@mail.com,North,Accessories,Backpack,3,1806.31,Paid,5418.93,5418.93
+ORD-1447,2025-12-01,Sneha Mehta,sneha.mehta@mail.com,South,Accessories,Water Bottle,15,632.11,Pending,9481.65,9481.65
+ORD-1416,2025-12-01,Priya Sharma,priya.sharma@mail.com,North,Accessories,Water Bottle,6,624.32,Paid,3745.92,3745.92
+ORD-1481,2025-12-01,Aarav Nair,aarav.nair@mail.com,East,Stationery,Notebook Pack,15,459.75,Paid,6896.25,6896.25
+ORD-1301,2025-12-01,Pooja Singh,pooja.singh@mail.com,West,Furniture,Bookshelf,5,5419.57,Refunded,27097.85,0.0
+ORD-1381,2025-12-02,Rahul Iyer,rahul.iyer@mail.com,North,Accessories,Water Bottle,9,649.0,Pending,5841.0,5841.0
+ORD-1174,2025-12-03,Priya Gupta,priya.gupta@mail.com,West,Stationery,Pen Set,9,313.66,Paid,2822.94,2822.94
+ORD-1314,2025-12-03,Arjun Singh,arjun.singh@mail.com,East,Furniture,Bookshelf,3,5017.2,Pending,15051.6,15051.6
+ORD-1116,2025-12-03,Priya Nair,priya.nair@mail.com,North,Stationery,Pen Set,6,330.78,Paid,1984.68,1984.68
+ORD-1093,2025-12-03,Meera Reddy,meera.reddy@mail.com,South,Accessories,Backpack,1,1793.72,Paid,1793.72,1793.72
+ORD-1199,2025-12-04,Rahul Iyer,rahul.iyer@mail.com,West,Electronics,Laptop,5,52821.79,Paid,264108.95,264108.95
+ORD-1164,2025-12-04,Pooja Kapoor,pooja.kapoor@mail.com,North,Stationery,Notebook Pack,12,428.15,Paid,5137.8,5137.8
+ORD-1215,2025-12-04,Meera Sharma,Unknown,North,Accessories,Backpack,5,1827.15,Paid,9135.75,9135.75
+ORD-1488,2025-12-04,Rohan Verma,rohan.verma@mail.com,South,Accessories,Backpack,4,1813.69,Paid,7254.76,7254.76
+ORD-1287,2025-12-04,Karan Joshi,karan.joshi@mail.com,South,Furniture,Office Chair,4,7799.58,Paid,31198.32,31198.32
+ORD-1195,2025-12-04,Rahul Joshi,rahul.joshi@mail.com,North,Electronics,Smartphone,2,24706.92,Paid,49413.84,49413.84
+ORD-1304,2025-12-05,Vikram Verma,vikram.verma@mail.com,South,Furniture,Bookshelf,2,4982.0,Paid,9964.0,9964.0
+ORD-1375,2025-12-05,Vikram Sharma,vikram.sharma@mail.com,North,Electronics,Laptop,3,54597.85,Paid,163793.55,163793.55
+ORD-1496,2025-12-05,Arjun Sharma,arjun.sharma@mail.com,West,Electronics,Laptop,3,51774.35,Paid,155323.05,155323.05
+ORD-1180,2025-12-06,Meera Verma,meera.verma@mail.com,North,Furniture,Office Chair,5,8011.0,Unknown,40055.0,40055.0
+ORD-1031,2025-12-06,Sneha Verma,sneha.verma@mail.com,West,Stationery,Pen Set,15,321.0,Paid,4815.0,4815.0
+ORD-1440,2025-12-06,Priya Gupta,Unknown,East,Accessories,Water Bottle,6,632.66,Pending,3795.96,3795.96
+ORD-1233,2025-12-07,Rahul Singh,rahul.singh@mail.com,East,Stationery,Notebook Pack,3,436.0,Pending,1308.0,1308.0
+ORD-1057,2025-12-07,Rahul Reddy,rahul.reddy@mail.com,North,Electronics,Headphones,2,3400.8,Paid,6801.6,6801.6
+ORD-1027,2025-12-07,Sneha Verma,sneha.verma@mail.com,North,Electronics,Headphones,4,3382.43,Paid,13529.72,13529.72
+ORD-1163,2025-12-07,Karan Mehta,karan.mehta@mail.com,East,Furniture,Office Chair,1,7844.0,Paid,7844.0,7844.0
+ORD-1218,2025-12-07,Ananya Verma,ananya.verma@mail.com,South,Stationery,Pen Set,6,331.93,Pending,1991.58,1991.58
+ORD-1141,2025-12-08,Karan Singh,karan.singh@mail.com,North,Electronics,Headphones,4,3409.55,Paid,13638.2,13638.2
+ORD-1083,2025-12-08,Rahul Nair,rahul.nair@mail.com,South,Furniture,Bookshelf,2,5257.72,Paid,10515.44,10515.44
+ORD-1086,2025-12-09,Karan Sharma,karan.sharma@mail.com,West,Stationery,Pen Set,6,324.89,Paid,1949.34,1949.34
+ORD-1032,2025-12-09,Ananya Mehta,ananya.mehta@mail.com,East,Electronics,Smartphone,5,24831.82,Refunded,124159.1,0.0
+ORD-1252,2025-12-09,Vikram Iyer,vikram.iyer@mail.com,South,Accessories,Water Bottle,9,629.45,Paid,5665.05,5665.05
+ORD-1476,2025-12-10,Rohan Mehta,rohan.mehta@mail.com,West,Electronics,Laptop,5,52920.69,Paid,264603.45,264603.45
+ORD-1074,2025-12-10,Arjun Mehta,arjun.mehta@mail.com,West,Electronics,Laptop,4,54380.3,Paid,217521.2,217521.2
+ORD-1069,2025-12-11,Arjun Nair,arjun.nair@mail.com,North,Furniture,Office Chair,4,8187.01,Paid,32748.04,32748.04
+ORD-1194,2025-12-11,Arjun Verma,arjun.verma@mail.com,South,Furniture,Standing Desk,1,17248.68,Pending,17248.68,17248.68
+ORD-1482,2025-12-12,Neha Sharma,neha.sharma@mail.com,West,Stationery,Pen Set,15,314.88,Paid,4723.2,4723.2
+ORD-1246,2025-12-13,Rohan Gupta,rohan.gupta@mail.com,North,Stationery,Pen Set,6,330.12,Paid,1980.72,1980.72
+ORD-1448,2025-12-13,Vikram Kapoor,vikram.kapoor@mail.com,East,Electronics,Smartphone,4,24380.0,Paid,97520.0,97520.0
+ORD-1105,2025-12-13,Rohan Sharma,rohan.sharma@mail.com,South,Furniture,Standing Desk,3,16579.7,Paid,49739.1,49739.1
+ORD-1310,2025-12-13,Meera Mehta,meera.mehta@mail.com,West,Stationery,Notebook Pack,12,458.07,Paid,5496.84,5496.84
+ORD-1402,2025-12-14,Priya Joshi,priya.joshi@mail.com,West,Accessories,Water Bottle,6,676.86,Paid,4061.16,4061.16
+ORD-1453,2025-12-14,Pooja Gupta,pooja.gupta@mail.com,East,Electronics,Headphones,3,3611.22,Paid,10833.66,10833.66
+ORD-1396,2025-12-15,Vikram Nair,vikram.nair@mail.com,South,Electronics,Laptop,3,51249.77,Paid,153749.31,153749.31
+ORD-1193,2025-12-15,Meera Verma,meera.verma@mail.com,West,Furniture,Bookshelf,5,5010.09,Pending,25050.45,25050.45
+ORD-1332,2025-12-15,Aarav Iyer,Unknown,West,Furniture,Office Chair,5,7975.05,Paid,39875.25,39875.25
+ORD-1408,2025-12-15,Rohan Sharma,rohan.sharma@mail.com,East,Furniture,Standing Desk,4,15752.34,Paid,63009.36,63009.36
+ORD-1474,2025-12-16,Aarav Sharma,aarav.sharma@mail.com,South,Accessories,Water Bottle,3,624.81,Paid,1874.43,1874.43
+ORD-1338,2025-12-16,Aarav Reddy,aarav.reddy@mail.com,North,Furniture,Office Chair,2,7610.58,Pending,15221.16,15221.16
+ORD-1457,2025-12-16,Sneha Nair,sneha.nair@mail.com,North,Electronics,Laptop,1,54330.42,Paid,54330.42,54330.42
+ORD-1005,2025-12-17,Ananya Reddy,Unknown,South,Electronics,Smartphone,1,22843.11,Paid,22843.11,22843.11
+ORD-1283,2025-12-17,Sneha Nair,sneha.nair@mail.com,East,Stationery,Pen Set,9,308.42,Paid,2775.78,2775.78
+ORD-1307,2025-12-17,Ananya Sharma,ananya.sharma@mail.com,South,Stationery,Pen Set,12,307.0,Paid,3684.0,3684.0
+ORD-1423,2025-12-17,Sneha Verma,Unknown,South,Electronics,Headphones,1,3671.94,Paid,3671.94,3671.94
+ORD-1251,2025-12-18,Pooja Kapoor,pooja.kapoor@mail.com,West,Furniture,Standing Desk,1,15868.66,Refunded,15868.66,0.0
+ORD-1128,2025-12-18,Vikram Kapoor,vikram.kapoor@mail.com,South,Stationery,Pen Set,9,316.09,Paid,2844.81,2844.81
+ORD-1157,2025-12-19,Neha Singh,neha.singh@mail.com,East,Electronics,Laptop,1,51397.21,Paid,51397.21,51397.21
+ORD-1265,2025-12-19,Priya Reddy,priya.reddy@mail.com,East,Electronics,Smartphone,4,24478.0,Paid,97912.0,97912.0
+ORD-1327,2025-12-20,Sneha Reddy,sneha.reddy@mail.com,South,Electronics,Laptop,2,50778.59,Paid,101557.18,101557.18
+ORD-1066,2025-12-21,Vikram Mehta,vikram.mehta@mail.com,South,Stationery,Pen Set,9,323.07,Refunded,2907.63,0.0
+ORD-1345,2025-12-21,Meera Singh,meera.singh@mail.com,West,Electronics,Headphones,2,3488.74,Paid,6977.48,6977.48
+ORD-1250,2025-12-21,Meera Nair,meera.nair@mail.com,East,Accessories,Water Bottle,9,633.83,Paid,5704.47,5704.47
+ORD-1294,2025-12-23,Vikram Sharma,vikram.sharma@mail.com,North,Electronics,Laptop,3,52331.77,Paid,156995.31,156995.31
+ORD-1028,2025-12-23,Sneha Nair,sneha.nair@mail.com,East,Furniture,Standing Desk,1,17266.27,Paid,17266.27,17266.27
+ORD-1053,2025-12-23,Arjun Verma,arjun.verma@mail.com,North,Accessories,Water Bottle,15,678.89,Paid,10183.35,10183.35
+ORD-1293,2025-12-24,Karan Gupta,karan.gupta@mail.com,East,Accessories,Backpack,2,1736.51,Paid,3473.02,3473.02
+ORD-1351,2025-12-24,Pooja Mehta,pooja.mehta@mail.com,West,Furniture,Bookshelf,3,4957.39,Refunded,14872.17,0.0
+ORD-1169,2025-12-24,Rohan Verma,Unknown,South,Accessories,Backpack,5,1715.9,Paid,8579.5,8579.5
+ORD-1068,2025-12-25,Neha Nair,neha.nair@mail.com,East,Accessories,Backpack,4,1785.26,Paid,7141.04,7141.04
+ORD-1316,2025-12-25,Arjun Iyer,arjun.iyer@mail.com,South,Furniture,Bookshelf,4,5417.54,Paid,21670.16,21670.16
+ORD-1147,2025-12-25,Sneha Nair,sneha.nair@mail.com,East,Stationery,Notebook Pack,9,459.14,Paid,4132.26,4132.26
+ORD-1359,2025-12-26,Aarav Singh,aarav.singh@mail.com,East,Stationery,Pen Set,9,304.74,Paid,2742.66,2742.66
+ORD-1302,2025-12-26,Pooja Sharma,pooja.sharma@mail.com,East,Furniture,Standing Desk,3,16178.81,Paid,48536.43,48536.43
+ORD-1236,2025-12-26,Pooja Joshi,pooja.joshi@mail.com,East,Furniture,Standing Desk,4,17147.9,Paid,68591.6,68591.6
+ORD-1091,2025-12-27,Rahul Gupta,rahul.gupta@mail.com,South,Stationery,Notebook Pack,3,465.25,Paid,1395.75,1395.75
